@@ -1,0 +1,143 @@
+---
+import "../styles/home.css";
+const base = import.meta.env.BASE_URL;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f7efda" />
+    <meta
+      name="description"
+      content="Two playful pizza maths games for curious kids."
+    />
+    <title>Pizza Math Club · Choose your adventure</title>
+    <link
+      rel="icon"
+      href={`${base}assets/ufo/pizza.svg`}
+      type="image/svg+xml"
+    />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <a class="brand" href={base}>
+          <span class="brand-icon">
+            <img src={`${base}assets/ufo/pizza.svg`} alt="" />
+          </span>
+          <span>
+            Pizza Math Club<small>LITTLE GAMES, BIG SMILES</small>
+          </span>
+        </a>
+        <span class="header-note">
+          <span aria-hidden="true">✦</span> Made for curious minds
+        </span>
+      </header>
+      <main>
+        <section class="intro">
+          <div>
+            <span class="eyebrow">
+              <span aria-hidden="true">✦</span> WELCOME TO THE CLUB
+            </span>
+            <h1>
+              Pick your pizza <em>adventure!</em>
+            </h1>
+            <p>
+              Make ten, serve happy friends and have a little fun with numbers.
+            </p>
+          </div>
+          <div class="intro-badge" aria-hidden="true">
+            <img src={`${base}assets/customer-0.webp`} alt="" />
+            <span>LET'S PLAY!</span>
+          </div>
+        </section>
+        <section aria-labelledby="games-title">
+          <div class="section-heading">
+            <div>
+              <span class="section-kicker">READY WHEN YOU ARE</span>
+              <h2 id="games-title">Choose a game</h2>
+            </div>
+            <span class="game-count">2 tasty adventures</span>
+          </div>
+          <div class="games-grid">
+            <a class="game-link truck" href={`${base}truck/`}>
+              <article class="game-card">
+                <div class="card-picture">
+                  <img src={`${base}assets/food-truck.webp`} alt="" />
+                  <span class="picture-label">ON THE SIDEWALK</span>
+                  <span class="picture-icon" aria-hidden="true">
+                    ✿
+                  </span>
+                </div>
+                <div class="card-content">
+                  <div class="game-meta">
+                    <span class="tag">45 SECOND RUSH</span>
+                    <span class="difficulty">AGES 6+</span>
+                  </div>
+                  <h3>Little Slice Truck</h3>
+                  <p>
+                    Help Chef Bear make pizzas and find the missing topping for
+                    each hungry friend.
+                  </p>
+                  <div class="card-bottom">
+                    <span class="last-score">
+                      <small>LAST SCORE</small>
+                      <strong id="truck-score">Ready to play</strong>
+                    </span>
+                    <span class="play-button">
+                      Let’s play <span aria-hidden="true">→</span>
+                    </span>
+                  </div>
+                </div>
+              </article>
+            </a>
+            <a class="game-link ufo" href={`${base}ufo/`}>
+              <article class="game-card">
+                <div class="card-picture">
+                  <img src={`${base}assets/ufo/station.png`} alt="" />
+                  <span class="picture-label">OUTER SPACE</span>
+                  <span class="picture-icon" aria-hidden="true">
+                    ✦
+                  </span>
+                </div>
+                <div class="card-content">
+                  <div class="game-meta">
+                    <span class="tag">10 PIZZA DELIVERIES</span>
+                    <span class="difficulty">AGES 6+</span>
+                  </div>
+                  <h3>UFO Express</h3>
+                  <p>
+                    Find the missing number and send little UFOs zooming off
+                    with their pizzas.
+                  </p>
+                  <div class="card-bottom">
+                    <span class="last-score">
+                      <small>LAST SCORE</small>
+                      <strong id="ufo-score">Ready to play</strong>
+                    </span>
+                    <span class="play-button">
+                      Let’s play <span aria-hidden="true">→</span>
+                    </span>
+                  </div>
+                </div>
+              </article>
+            </a>
+          </div>
+        </section>
+        <div class="bottom-note">
+          <span aria-hidden="true">♥</span> Every order is practice. Every smile
+          counts.
+        </div>
+      </main>
+      <footer>
+        <span>Pizza Math Club</span>
+        <span>Made for little thinkers and big appetites.</span>
+      </footer>
+    </div>
+    <script>
+      import "../selector";
+    </script>
+  </body>
+</html>

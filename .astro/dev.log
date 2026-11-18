@@ -1,0 +1,87 @@
+{"message":"connected.","label":"vite","level":"info"}
+{"message":"Generated 0ms","label":"types","level":"info"}
+{"message":"connected.","label":"vite","level":"info"}
+{"message":" astro  v7.4.12 ready in 140 ms\n┃ Local    http://127.0.0.1:5181/","label":"SKIP_FORMAT","level":"info"}
+{"message":"watching for file changes...","label":null,"level":"info"}
+{"message":"[200] /truck/ 14ms","label":null,"level":"info"}
+{"message":"[200] /ufo/ 6ms","label":null,"level":"info"}
+{"message":"src/ufo/pixi-game.ts","label":"watch","level":"info"}
+{"message":"[200] /ufo/ 6ms","label":null,"level":"info"}
+{"message":"[200] /ufo/ 2ms","label":null,"level":"info"}
+{"message":"[200] /ufo/ 2ms","label":null,"level":"info"}
+{"message":"src/ufo/pixi-game.ts","label":"watch","level":"info"}
+{"message":"[200] /ufo/ 5ms","label":null,"level":"info"}
+{"message":"[200] /ufo/ 1ms","label":null,"level":"info"}
+{"message":"[200] /truck/ 2ms","label":null,"level":"info"}
+{"message":"src/truck-pixi.ts","label":"watch","level":"info"}
+{"message":"[200] /truck/ 9ms","label":null,"level":"info"}
+{"message":"[200] /truck/ 2ms","label":null,"level":"info"}
+{"message":"[200] /truck/ 6ms","label":null,"level":"info"}
+{"message":"src/truck-pixi.ts","label":"watch","level":"info"}
+{"message":"src/ufo/pixi-game.ts","label":"watch","level":"info"}
+{"message":"[200] /truck/ 3ms","label":null,"level":"info"}
+{"message":"src/pizza-box.ts","label":"watch","level":"info"}
+{"message":"src/truck-pixi.ts","label":"watch","level":"info"}
+{"message":"src/ufo/pixi-game.ts","label":"watch","level":"info"}
+{"message":"[200] /truck/ 4ms","label":null,"level":"info"}
+{"message":"[200] /truck/ 2ms","label":null,"level":"info"}
+{"message":"[200] /ufo/ 2ms","label":null,"level":"info"}
+{"message":"src/truck-pixi.ts","label":"watch","level":"info"}
+{"message":"[200] /ufo/ 3ms","label":null,"level":"info"}
+{"message":"[200] /truck/ 1ms","label":null,"level":"info"}
+{"message":"[200] / 8ms","label":null,"level":"info"}
+{"message":"src/truck-pixi.ts","label":"watch","level":"info"}
+{"message":"[200] / 13ms","label":null,"level":"info"}
+{"message":"src/truck-pixi.ts","label":"watch","level":"info"}
+{"message":"[200] / 5ms","label":null,"level":"info"}
+{"message":"[200] /truck/ 1ms","label":null,"level":"info"}
+{"message":"src/ufo/pixi-game.ts","label":"watch","level":"info"}
+{"message":"[200] /truck/ 3ms","label":null,"level":"info"}
+{"message":"src/ufo/pixi-game.ts","label":"watch","level":"info"}
+{"message":"[200] /truck/ 4ms","label":null,"level":"info"}
+{"message":"[200] /ufo/ 1ms","label":null,"level":"info"}
+{"message":"src/ufo/pixi-game.ts","label":"watch","level":"info"}
+{"message":"[200] /ufo/ 4ms","label":null,"level":"info"}
+{"message":"src/ufo/pixi-game.ts","label":"watch","level":"info"}
+{"message":"[200] /ufo/ 4ms","label":null,"level":"info"}
+{"message":"[200] /ufo/ 2ms","label":null,"level":"info"}
+{"message":"src/ufo/pixi-game.ts","label":"watch","level":"info"}
+{"message":"[200] /ufo/ 6ms","label":null,"level":"info"}
+{"message":"[200] /ufo/ 2ms","label":null,"level":"info"}
+{"message":"src/ufo/pixi-game.ts","label":"watch","level":"info"}
+{"message":"[200] /ufo/ 4ms","label":null,"level":"info"}
+{"message":"[200] /ufo/ 1ms","label":null,"level":"info"}
+{"message":"[200] / 2ms","label":null,"level":"info"}
+{"message":"src/ufo/pixi-game.ts","label":"watch","level":"info"}
+{"message":"[200] / 3ms","label":null,"level":"info"}
+{"message":"src/ufo/pixi-game.ts","label":"watch","level":"info"}
+{"message":"[200] / 6ms","label":null,"level":"info"}
+{"message":"[200] /ufo/ 1ms","label":null,"level":"info"}
+{"message":"src/ufo/model.ts","label":"watch","level":"info"}
+{"message":"[200] /ufo/ 5ms","label":null,"level":"info"}
+{"message":"src/ufo/pixi-game.ts","label":"watch","level":"info"}
+{"message":"[200] /ufo/ 4ms","label":null,"level":"info"}
+{"message":"[200] /ufo/ 1ms","label":null,"level":"info"}
+{"message":"src/ufo/pixi-game.ts","label":"watch","level":"info"}
+{"message":"[200] /ufo/ 10ms","label":null,"level":"info"}
+{"message":"src/ufo/delivery-art.ts","label":"watch","level":"info"}
+{"message":"[200] /ufo/ 6ms","label":null,"level":"info"}
+{"message":"src/ufo/delivery-motion.ts","label":"watch","level":"info"}
+{"message":"src/ufo/pixi-game.ts","label":"watch","level":"info"}
+{"message":"[200] /ufo/ 4ms","label":null,"level":"info"}
+{"message":"src/ufo/model.ts","label":"watch","level":"info"}
+{"message":"[200] /ufo/ 8ms","label":null,"level":"info"}
+{"message":"src/ufo/delivery-motion.ts","label":"watch","level":"info"}
+{"message":"src/ufo/pixi-game.ts","label":"watch","level":"info"}
+{"message":"[200] /ufo/ 11ms","label":null,"level":"info"}
+{"message":"src/ufo/delivery-motion.ts","label":"watch","level":"info"}
+{"message":"[200] /ufo/ 4ms","label":null,"level":"info"}
+{"message":"src/ufo/delivery-motion.ts","label":"watch","level":"info"}
+{"message":"[200] /ufo/ 5ms","label":null,"level":"info"}
+{"message":"[Unhandled error] SyntaxError: The requested module '/src/ufo/delivery-motion.ts?t=1794924915636' does not provide an export named 'waitingPoint'\n","label":"vite","level":"error"}
+{"message":"changed tsconfig file detected: /home/lkovacs/Projects/games/pizza-math-rush/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.","label":"vite","level":"info"}
+{"message":"program reload","label":"vite","level":"info"}
+{"message":"Configuration file updated. Restarting...","label":null,"level":"info"}
+{"message":"connected.","label":"vite","level":"info"}
+{"message":"connected.","label":"vite","level":"info"}
+{"message":"server restarted.","label":"vite","level":"info"}

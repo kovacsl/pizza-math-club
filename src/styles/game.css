@@ -1,0 +1,35 @@
+:root {
+  color-scheme: light;
+  font-family: Fredoka, Nunito, system-ui, sans-serif;
+  background: #17116a;
+}
+
+* { box-sizing: border-box; }
+
+html,
+body,
+#game-root {
+  inline-size: 100%;
+  min-block-size: 100%;
+  margin: 0;
+}
+
+body {
+  min-block-size: 100dvh;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+#game-root {
+  position: fixed;
+  inset: 0;
+  block-size: 100dvh;
+  touch-action: manipulation;
+}
+
+.game-canvas {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  touch-action: manipulation;
+}

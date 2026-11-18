@@ -1,0 +1,386 @@
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@500;600;700;800;900&display=swap");
+
+:root {
+  color: #503a30;
+  background: #f7f0df;
+  font-family: Nunito, system-ui, sans-serif;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 12% 2%, #fffdf1, transparent 45%),
+    radial-gradient(ellipse at 90% 15%, #f4e6c7, transparent 38%), #f7f0df;
+}
+
+.page {
+  inline-size: min(67.5rem, calc(100% - 3rem));
+  margin-inline: auto;
+}
+
+.site-header,
+.games-grid,
+.card-bottom,
+footer,
+.section-heading,
+.game-meta {
+  display: flex;
+  align-items: center;
+}
+
+.site-header {
+  min-block-size: 5.75rem;
+  justify-content: space-between;
+  border-block-end: 0.0625rem solid #dfd0b7;
+}
+
+.brand {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  color: #513c32;
+  font:
+    600 1.6rem/1 Fredoka,
+    sans-serif;
+  text-decoration: none;
+}
+.brand-icon {
+  display: grid;
+  inline-size: 3.2rem;
+  block-size: 3.2rem;
+  place-items: center;
+  border: 0.125rem solid #dfba80;
+  border-radius: 1rem;
+  background: #ffe2a6;
+  transform: rotate(-7deg);
+}
+.brand-icon img {
+  inline-size: 2.25rem;
+  block-size: 2.25rem;
+}
+.brand small {
+  display: block;
+  margin-block-start: 0.35rem;
+  color: #9a8061;
+  font:
+    900 0.5rem Nunito,
+    sans-serif;
+  letter-spacing: 0.1em;
+}
+.header-note {
+  color: #9c8568;
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+.header-note span {
+  color: #dca957;
+}
+
+.intro {
+  position: relative;
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  justify-content: space-between;
+  min-block-size: 14rem;
+  margin-block: 1.9rem 2.2rem;
+  padding: 2.25rem 3.4rem;
+  overflow: hidden;
+  border: 0.125rem solid #b7c8aa;
+  border-radius: 1.7rem;
+  background: #ebefd9;
+}
+.intro > div:first-child {
+  position: relative;
+  z-index: 1;
+  min-inline-size: 0;
+  max-inline-size: 42rem;
+}
+.eyebrow,
+.section-kicker,
+.tag,
+.difficulty,
+.last-score small {
+  font-size: 0.62rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+}
+.eyebrow,
+.section-kicker {
+  color: #79916f;
+}
+.intro h1 {
+  margin: 0.7rem 0;
+  font:
+    600 clamp(2.2rem, 5vw, 3.4rem)/1.04 Fredoka,
+    sans-serif;
+}
+.intro h1 em {
+  color: #ca6654;
+  font-style: normal;
+}
+.intro p {
+  max-inline-size: 38rem;
+  margin: 0;
+  color: #7c6c57;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.6;
+}
+.intro-badge {
+  position: relative;
+  margin-inline-end: 1.125rem;
+}
+.intro-badge img {
+  display: block;
+  flex: none;
+  inline-size: 10rem;
+  block-size: 10rem;
+  object-fit: contain;
+  border: 0.125rem solid #d7dcb6;
+  border-radius: 50%;
+  background: #fff8e4;
+}
+.intro-badge span {
+  position: absolute;
+  right: -2rem;
+  top: -0.75rem;
+  display: grid;
+  flex: none;
+  inline-size: 3.65rem;
+  block-size: 3.65rem;
+  margin-block-start: 0.4rem;
+  padding: 0.6rem;
+  place-items: center;
+  border: 0.125rem solid #ad8254;
+  border-radius: 50%;
+  background: #f9d178;
+  color: #765338;
+  font:
+    600 0.68rem/1.15 Fredoka,
+    sans-serif;
+  text-align: center;
+  transform: rotate(12deg);
+}
+
+.section-heading {
+  justify-content: space-between;
+  margin-block-end: 1.05rem;
+}
+.section-heading h2 {
+  margin: 0.3rem 0 0;
+  font:
+    600 1.75rem Fredoka,
+    sans-serif;
+}
+.section-kicker {
+  color: #b48c63;
+}
+.game-count {
+  color: #9b856c;
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+.games-grid {
+  gap: 1.5rem;
+  align-items: stretch;
+}
+.game-link {
+  flex: 1;
+  min-inline-size: 0;
+  border-radius: 1.5rem;
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+.game-link:hover {
+  transform: translateY(-0.3rem);
+}
+.game-link:focus-visible {
+  outline: 0.25rem solid #3c8b9a;
+  outline-offset: 0.3rem;
+}
+.game-card {
+  block-size: 100%;
+  overflow: hidden;
+  border: 0.125rem solid #755344;
+  border-radius: 1.5rem;
+  background: #fffaf0;
+  box-shadow:
+    0 0.4rem #d4b998,
+    0 0.9rem 1.9rem #6543230b;
+}
+.card-picture {
+  position: relative;
+  block-size: 14rem;
+  overflow: hidden;
+  border-block-end: 0.125rem solid #755344;
+  background: #a7caba;
+}
+.card-picture img {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+.ufo .card-picture img {
+  object-position: center 28%;
+}
+.picture-label {
+  position: absolute;
+  inset: 0.9rem auto auto 1rem;
+  padding: 0.4rem 0.6rem;
+  border: 0.1rem solid #8c6d52;
+  border-radius: 0.6rem;
+  background: #fff8e7ef;
+  color: #775842;
+  font-size: 0.58rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+}
+.picture-icon {
+  position: absolute;
+  inset: auto 1rem 0.8rem auto;
+  display: grid;
+  inline-size: 2.25rem;
+  block-size: 2.25rem;
+  place-items: center;
+  border: 0.125rem solid #a77d59;
+  border-radius: 50%;
+  background: #fff4d9;
+  color: #d9785b;
+  font-size: 1.3rem;
+}
+.card-content {
+  padding: 1.35rem 1.55rem 1.45rem;
+}
+.game-meta,
+.card-bottom {
+  justify-content: space-between;
+  gap: 0.65rem;
+}
+.tag {
+  padding: 0.35rem 0.55rem;
+  border-radius: 0.5rem;
+  background: #e5efdf;
+  color: #72967c;
+}
+.ufo .tag {
+  background: #f0e4f6;
+  color: #8060a2;
+}
+.difficulty {
+  color: #ae9880;
+}
+.game-card h3 {
+  margin: 0.8rem 0 0.35rem;
+  color: #553d31;
+  font:
+    600 1.75rem Fredoka,
+    sans-serif;
+}
+.game-card p {
+  min-block-size: 3.1rem;
+  margin: 0;
+  color: #85715d;
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.6;
+}
+.card-bottom {
+  margin-block-start: 1.4rem;
+  padding-block-start: 1rem;
+  border-block-start: 0.0625rem dashed #e2d4bc;
+}
+.last-score small {
+  display: block;
+  color: #ad987f;
+}
+.last-score strong {
+  display: block;
+  margin-block-start: 0.3rem;
+  color: #765c4b;
+  font:
+    500 0.9rem Fredoka,
+    sans-serif;
+}
+.play-button {
+  padding: 0.7rem 0.95rem;
+  border: 0.125rem solid #a65341;
+  border-radius: 0.75rem;
+  background: #d6715a;
+  box-shadow: 0 0.2rem #a65341;
+  color: #fffaf0;
+  font:
+    500 0.95rem Fredoka,
+    sans-serif;
+  white-space: nowrap;
+}
+.ufo .play-button {
+  border-color: #5e477b;
+  background: #8061a6;
+  box-shadow: 0 0.2rem #5e477b;
+}
+.bottom-note {
+  margin: 1.9rem 0 1.6rem;
+  color: #a38b70;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-align: center;
+}
+footer {
+  justify-content: space-between;
+  gap: 0.65rem;
+  padding: 1.3rem 0 1.75rem;
+  border-block-start: 0.0625rem solid #e5d8c0;
+  color: #b09b80;
+  font-size: 0.62rem;
+  font-weight: 800;
+}
+footer span:first-child {
+  color: #8c765f;
+}
+
+@media (max-width: 44rem) {
+  .page {
+    inline-size: calc(100% - 1.75rem);
+  }
+  .header-note {
+    display: none;
+  }
+  .intro {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.25rem;
+    min-block-size: 12.25rem;
+    padding: 1.5rem;
+  }
+  .intro > div:first-child {
+    flex: 1 1 20rem;
+  }
+  .intro-badge img {
+    inline-size: 6.25rem;
+    block-size: 6.25rem;
+  }
+  .intro-badge span {
+    inline-size: 3rem;
+    block-size: 3rem;
+    padding: 0.45rem;
+    font-size: 0.6rem;
+  }
+  .games-grid {
+    flex-direction: column;
+  }
+  .card-picture {
+    block-size: 12.5rem;
+  }
+  footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
